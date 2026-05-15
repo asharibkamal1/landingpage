@@ -205,3 +205,14 @@ Visuals:
 - Auto-scale TrackingAPI by CPU/RPS/queue depth.
 - Retention strategy: hot 6 months, warm archive beyond.
 - DR: cross-region replica + tested restore runbooks.
+
+## 11) Four Landing Pages (Implemented Location)
+
+The four landing pages are implemented in `src/LandingPortal/Views/Campaign/`:
+
+1. `TaxAwareness.cshtml` -> `/campaign/tax-awareness`
+2. `FilerBenefits.cshtml` -> `/campaign/filer-benefits`
+3. `DeadlineReminder.cshtml` -> `/campaign/deadline-reminder`
+4. `WithholdingCalculator.cshtml` -> `/campaign/withholding-calculator`
+
+Routing is in `src/LandingPortal/Controllers/CampaignController.cs`, and all pages share `src/LandingPortal/Views/Campaign/_LandingLayout.cshtml`.
